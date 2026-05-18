@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pediatrik - Clínica Pediátrica</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600&family=Poppins:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Nunito', sans-serif;
+    background-color: #f8f6f2;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #f4e7c5, #dce5c3);
+    padding: 40px 20px;
+    text-align: center;
+}
+
+header img {
+    width: 120px;
+}
+
+h1 {
+    font-family: 'Poppins', sans-serif;
+    color: #4b6b1f;
+}
+
+/* NAV */
+nav {
+    background-color: #ffffff;
+    padding: 12px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+nav a {
+    margin: 0 12px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+/* SECCIONES */
+section {
+    padding: 50px 30px;
+}
+
+h2 {
+    font-family: 'Poppins', sans-serif;
+    color: #6b8e23;
+}
+
+/* MISION Y VISION */
+.mision-vision {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.mv-box {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    flex: 1;
+    min-width: 250px;
+}
+
+/* VALORES */
+.valores-box {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    width: 300px;
+}
+
+.valores-box ul {
+    list-style: none;
+    padding: 0;
+}
+
+.valores-box li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+/* TARJETAS */
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    width: 250px;
+}
+
+/* GALERÍA */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+/* BOTÓN */
+button {
+    background-color: #6b8e23;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+}
+
+/* WHATSAPP */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    text-decoration: none;
+}
+
+/* ANIMACIÓN */
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: 0.8s;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* FOOTER */
+footer {
+    background-color: #f4e7c5;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="logo.png">
+    <h1>Pediatrik</h1>
+    <p>Clínica Pediátrica</p>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#valores">Valores</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#doctoras">Doctoras</a>
+    <a href="#galeria">Clínica</a>
+    <a href="#citas">Citas</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="inicio" class="hero fade-in">
+    <h2>Cuidamos con amor lo más importante de tu vida</h2>
+    <p>Atención pediátrica de calidad, segura y confiable</p>
+    <button onclick="window.open('https://wa.me/50255551234')">Agendar cita</button>
+</section>
+
+<section id="nosotros" class="fade-in">
+    <div class="mision-vision">
+        <div class="mv-box">
+            <h2>Misión</h2>
+            <p>Brindar atención médica pediátrica de alta calidad en un ambiente seguro, confiable y humano.</p>
+        </div>
+
+        <div class="mv-box">
+            <h2>Visión</h2>
+            <p>Promover la prevención de enfermedades y educación en salud infantil a largo plazo.</p>
+        </div>
+    </div>
+</section>
+
+<section id="valores" class="fade-in">
+    <h2>Valores</h2>
+    <div class="valores-box">
+        <ul>
+            <li>Confianza</li>
+            <li>Seguridad</li>
+            <li>Empatía</li>
+            <li>Integridad</li>
+            <li>Profesionalismo</li>
+            <li>Calidad</li>
+            <li>Excelencia</li>
+            <li>Respeto</li>
+            <li>Eficiencia</li>
+        </ul>
+    </div>
+</section>
+
+<section id="servicios" class="fade-in">
+    <h2>Servicios</h2>
+    <div class="cards">
+        <div class="card">Consulta pediátrica</div>
+        <div class="card">Vacunación</div>
+        <div class="card">Chequeos preventivos</div>
+        <div class="card">Control de crecimiento</div>
+    </div>
+</section>
+
+<section id="doctoras" class="fade-in">
+    <h2>Doctoras</h2>
+    <p>👩‍⚕️ Dra. Lourdes Serrano – Pediatra</p>
+    <p>👩‍⚕️ Dra. Adriana Paz – Pediatra</p>
+</section>
+
+<section id="galeria" class="fade-in">
+    <h2>Nuestra Clínica</h2>
+
+    <div class="gallery">
+        <img src="plan.png">
+        <img src="exterior.png">
+        <img src="sala.png">
+        <img src="recepcion.png">
+        <img src="consultorio1.png">
+        <img src="consultorio2.png">
+        <img src="bano_pacientes.png">
+        <img src="bano_personal.png">
+    </div>
+
+</section>
+
+<section id="citas" class="fade-in">
+    <h2>Agenda tu cita</h2>
+
+    <button onclick="window.open('https://wa.me/50255551234')">
+        WhatsApp
+    </button>
+
+    <br><br>
+
+    <iframe src="https://calendly.com/pediatrik/consulta" width="100%" height="600"></iframe>
+</section>
+
+<section id="contacto" class="fade-in">
+    <h2>Contacto</h2>
+    <p>📍 Medika 10, Zona 10</p>
+    <p>📞 5555-1234</p>
+    <p>📧 pediatrik@gmail.com</p>
+    <p>Instagram: pediatrikgt</p>
+    <p>Facebook: Pediatrik GT</p>
+</section>
+
+<footer>
+    <p>Pediatrik © 2026</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/50255551234">💬</a>
+
+<script>
+const elements = document.querySelectorAll('.fade-in');
+
+const showOnScroll = () => {
+    const triggerBottom = window.innerHeight * 0.85;
+
+    elements.forEach(el => {
+        if (el.getBoundingClientRect().top < triggerBottom) {
+            el.classList.add('visible');
+        }
+    });
+};
+
+window.addEventListener('scroll', showOnScroll);
+showOnScroll();
+</script>
+
+</body>
+</html>
